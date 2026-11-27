@@ -1,0 +1,414 @@
+{
+  "main": {
+    "label": "western Atlantic pairs only",
+    "H0_temp_pref": {
+      "n": 38,
+      "pacific_larger": 19,
+      "share_pacific": 0.5,
+      "p": 0.564292660317733,
+      "ci95": [
+        0.3337890061130966,
+        0.6662109938869034
+      ],
+      "median_log_ratio": 0.009999999999997997,
+      "median_diff_C": 0.0
+    },
+    "H1_fish_lmax": {
+      "n": 44,
+      "pacific_larger": 20,
+      "share_pacific": 0.45454545454545453,
+      "p": 0.7743095838019372,
+      "ci95": [
+        0.30390711351600935,
+        0.6115278775265933
+      ],
+      "median_log_ratio": -0.0237526155083011
+    },
+    "H1_strong_met": false,
+    "H2_gbif_regression": {
+      "n": 45,
+      "intercept": -0.005313933852246043,
+      "intercept_se": 0.1088607624908976,
+      "p_one_sided": 0.5193532383124216,
+      "slope": 0.012766018083720786,
+      "slope_se": 0.03793326157289185,
+      "p_slope": 0.7381014647275512
+    },
+    "H2_fish_lcommon": {
+      "n": 14,
+      "pacific_larger": 4,
+      "share_pacific": 0.2857142857142857,
+      "p": 0.9713134765625,
+      "ci95": [
+        0.08388931830664585,
+        0.5810352571836616
+      ],
+      "median_log_ratio": -0.2372289897975577
+    },
+    "H3_invert_lmax": {
+      "n": 5,
+      "pacific_larger": 4,
+      "share_pacific": 0.8,
+      "p": 0.1875,
+      "ci95": [
+        0.28358206388191054,
+        0.9949492366205319
+      ],
+      "median_log_ratio": 0.1273984943558252
+    },
+    "H3_Bivalves": {
+      "n": 0
+    },
+    "H3_Crustaceans": {
+      "n": 3,
+      "pacific_larger": 3,
+      "share_pacific": 1.0,
+      "p": 0.125,
+      "ci95": [
+        0.2924017738212867,
+        1.0
+      ],
+      "median_log_ratio": 0.1273984943558252
+    },
+    "H3_Echinoids": {
+      "n": 1,
+      "pacific_larger": 1,
+      "share_pacific": 1.0,
+      "p": 0.5,
+      "ci95": [
+        0.025000000000000022,
+        1.0
+      ],
+      "median_log_ratio": 0.1431008436406732
+    },
+    "H3_Gastropods": {
+      "n": 1,
+      "pacific_larger": 0,
+      "share_pacific": 0.0,
+      "p": 1.0,
+      "ci95": [
+        0.0,
+        0.975
+      ],
+      "median_log_ratio": -0.0115608224010759
+    },
+    "H4_shape": {
+      "body_depth": {
+        "n": 40,
+        "pacific_larger": 18,
+        "share_pacific": 0.45,
+        "p": 0.6358280026288412,
+        "ci95": [
+          0.2925883500398799,
+          0.6150932054659867
+        ],
+        "median_log_ratio": -0.0127389879123162,
+        "p_holm": 0.8591810156867723
+      },
+      "head_len": {
+        "n": 40,
+        "pacific_larger": 17,
+        "share_pacific": 0.425,
+        "p": 0.42959050784338615,
+        "ci95": [
+          0.270429031268837,
+          0.5910994195730367
+        ],
+        "median_log_ratio": -0.0093248869751643,
+        "p_holm": 0.8591810156867723
+      },
+      "eye_diam": {
+        "n": 40,
+        "pacific_larger": 15,
+        "share_pacific": 0.375,
+        "p": 0.1538599441628321,
+        "ci95": [
+          0.22726272248182583,
+          0.541985247767389
+        ],
+        "median_log_ratio": -0.06564743808736255,
+        "p_holm": 0.4615798324884963
+      },
+      "caudal_ar": {
+        "n": 40,
+        "pacific_larger": 26,
+        "share_pacific": 0.65,
+        "p": 0.0806904677519924,
+        "ci95": [
+          0.48315554635100916,
+          0.7937175091292331
+        ],
+        "median_log_ratio": 0.08128293960563304,
+        "p_holm": 0.3227618710079696
+      }
+    },
+    "H6_time_fish": {
+      "n": 41,
+      "rho": 0.3170731707317074,
+      "p": 0.0433910624952526
+    },
+    "H6_time_all": {
+      "n": 47,
+      "rho": 0.2900838392599017,
+      "p": 0.04793761395478236
+    },
+    "posthoc_gbif_americas_regression": {
+      "n": 45,
+      "intercept": 0.008885058839580311,
+      "intercept_se": 0.12063507148226285,
+      "p_one_sided": 0.4708142788165094,
+      "slope": 0.017135400548132777,
+      "slope_se": 0.04010981099196996,
+      "p_slope": 0.671356475270647
+    },
+    "posthoc_side_check": {
+      "n": 47,
+      "correct": 47,
+      "median_share_ep_pacific": 0.9881472239550844,
+      "median_share_ep_atlantic": 8.583936593321697e-05
+    },
+    "H5_egg_literature": {
+      "n": 18,
+      "caribbean_larger": 16,
+      "share_caribbean": 0.8888888888888888,
+      "p": 0.0006561279296875
+    },
+    "posthoc_egg_vs_size_fisher": {
+      "table": [
+        [
+          16,
+          2
+        ],
+        [
+          24,
+          20
+        ]
+      ],
+      "p": 0.0176176349517267
+    },
+    "posthoc_power": {
+      "0.65": 0.6409824128129092,
+      "0.7": 0.8605958178385631,
+      "0.8": 0.9966095217796571,
+      "0.9": 0.9999995226480244,
+      "k_needed": 28
+    },
+    "all_lmax": {
+      "n": 49,
+      "pacific_larger": 24,
+      "share_pacific": 0.4897959183673469,
+      "p": 0.612275172659217,
+      "ci95": [
+        0.344247423087561,
+        0.6366217418612699
+      ],
+      "median_log_ratio": -0.0115608224010759
+    }
+  },
+  "sensitivity_with_east_atlantic": {
+    "label": "all pairs incl. east Atlantic members",
+    "H0_temp_pref": {
+      "n": 40,
+      "pacific_larger": 21,
+      "share_pacific": 0.525,
+      "p": 0.43731465619021037,
+      "ci95": [
+        0.3612801352643858,
+        0.6848802933650144
+      ],
+      "median_log_ratio": 0.14999999999999855,
+      "median_diff_C": -0.0499999999999989
+    },
+    "H1_fish_lmax": {
+      "n": 46,
+      "pacific_larger": 22,
+      "share_pacific": 0.4782608695652174,
+      "p": 0.6706309614881718,
+      "ci95": [
+        0.32887868692734024,
+        0.6305435264300557
+      ],
+      "median_log_ratio": -0.0187622882900446
+    },
+    "H1_strong_met": false,
+    "H2_gbif_regression": {
+      "n": 47,
+      "intercept": 0.011463942308518249,
+      "intercept_se": 0.09331801222507533,
+      "p_one_sided": 0.4513871991502325,
+      "slope": 0.01807332631036703,
+      "slope_se": 0.03299489986379082,
+      "p_slope": 0.5865627777229385
+    },
+    "H2_fish_lcommon": {
+      "n": 14,
+      "pacific_larger": 4,
+      "share_pacific": 0.2857142857142857,
+      "p": 0.9713134765625,
+      "ci95": [
+        0.08388931830664585,
+        0.5810352571836616
+      ],
+      "median_log_ratio": -0.2372289897975577
+    },
+    "H3_invert_lmax": {
+      "n": 5,
+      "pacific_larger": 4,
+      "share_pacific": 0.8,
+      "p": 0.1875,
+      "ci95": [
+        0.28358206388191054,
+        0.9949492366205319
+      ],
+      "median_log_ratio": 0.1273984943558252
+    },
+    "H3_Bivalves": {
+      "n": 0
+    },
+    "H3_Crustaceans": {
+      "n": 3,
+      "pacific_larger": 3,
+      "share_pacific": 1.0,
+      "p": 0.125,
+      "ci95": [
+        0.2924017738212867,
+        1.0
+      ],
+      "median_log_ratio": 0.1273984943558252
+    },
+    "H3_Echinoids": {
+      "n": 1,
+      "pacific_larger": 1,
+      "share_pacific": 1.0,
+      "p": 0.5,
+      "ci95": [
+        0.025000000000000022,
+        1.0
+      ],
+      "median_log_ratio": 0.1431008436406732
+    },
+    "H3_Gastropods": {
+      "n": 1,
+      "pacific_larger": 0,
+      "share_pacific": 0.0,
+      "p": 1.0,
+      "ci95": [
+        0.0,
+        0.975
+      ],
+      "median_log_ratio": -0.0115608224010759
+    },
+    "H4_shape": {
+      "body_depth": {
+        "n": 42,
+        "pacific_larger": 20,
+        "share_pacific": 0.47619047619047616,
+        "p": 0.8776143287523154,
+        "ci95": [
+          0.3200405088599476,
+          0.6358220290786675
+        ],
+        "median_log_ratio": -0.0114732829606687,
+        "p_holm": 1.0
+      },
+      "head_len": {
+        "n": 42,
+        "pacific_larger": 19,
+        "share_pacific": 0.4523809523809524,
+        "p": 0.6439689563703723,
+        "ci95": [
+          0.29845881319631673,
+          0.6132682127621287
+        ],
+        "median_log_ratio": -0.007740955442223699,
+        "p_holm": 1.0
+      },
+      "eye_diam": {
+        "n": 42,
+        "pacific_larger": 16,
+        "share_pacific": 0.38095238095238093,
+        "p": 0.16414940178310644,
+        "ci95": [
+          0.2357205468632009,
+          0.5436325045021014
+        ],
+        "median_log_ratio": -0.06564743808736255,
+        "p_holm": 0.4924482053493193
+      },
+      "caudal_ar": {
+        "n": 42,
+        "pacific_larger": 28,
+        "share_pacific": 0.6666666666666666,
+        "p": 0.04355852192384191,
+        "ci95": [
+          0.504512535736766,
+          0.8043319519634817
+        ],
+        "median_log_ratio": 0.08340490726430966,
+        "p_holm": 0.17423408769536763
+      }
+    },
+    "H6_time_fish": {
+      "n": 43,
+      "rho": 0.29569222658594163,
+      "p": 0.05421170660186653
+    },
+    "H6_time_all": {
+      "n": 49,
+      "rho": 0.26752047359268594,
+      "p": 0.06312207603107906
+    },
+    "posthoc_gbif_americas_regression": {
+      "n": 47,
+      "intercept": 0.012938536632670687,
+      "intercept_se": 0.0809777493540219,
+      "p_one_sided": 0.43688513726451056,
+      "slope": 0.018535416595000884,
+      "slope_se": 0.025732192903358816,
+      "p_slope": 0.4750531039135808
+    },
+    "posthoc_side_check": {
+      "n": 47,
+      "correct": 47,
+      "median_share_ep_pacific": 0.9881472239550844,
+      "median_share_ep_atlantic": 8.583936593321697e-05
+    },
+    "H5_egg_literature": {
+      "n": 18,
+      "caribbean_larger": 16,
+      "share_caribbean": 0.8888888888888888,
+      "p": 0.0006561279296875
+    },
+    "posthoc_egg_vs_size_fisher": {
+      "table": [
+        [
+          16,
+          2
+        ],
+        [
+          24,
+          22
+        ]
+      ],
+      "p": 0.008830564008651556
+    },
+    "posthoc_power": {
+      "0.65": 0.5551863016976337,
+      "0.7": 0.8089538528824853,
+      "0.8": 0.9942415100348533,
+      "0.9": 0.99999899999195,
+      "k_needed": 30
+    },
+    "all_lmax": {
+      "n": 51,
+      "pacific_larger": 26,
+      "share_pacific": 0.5098039215686274,
+      "p": 0.5,
+      "ci95": [
+        0.36595713967047466,
+        0.6524720370048858
+      ],
+      "median_log_ratio": 0.0154358248243568
+    }
+  }
+}

@@ -1,0 +1,138 @@
+pair_id,group,pacific_side,side_how,pacific_taxa,atlantic_taxa,mean_div,source,status,drop_reason,east_atlantic_only
+F01,Fishes,a,fao,Chaetodon humeralis,Chaetodon ocellatus,10.25,ODea2016_S4 (162),ok,,False
+F02,Fishes,a,fao,Mycteroperca jordani,Mycteroperca bonaci;Mycteroperca venenosa,2.72,ODea2016_S4 (163),ok,,False
+F03,Fishes,b,fao,Scarus perrico,Scarus hoefleri,3.16,ODea2016_S4 (163),ok,,True
+F04,Fishes,b,override,Balistes polylepis,Balistes capriscus,10.87,ODea2016_S4 (165),ok,,False
+F05,Fishes,a,fao,Chromis alta,Chromis enchrysura,3.6,ODea2016_S4 (166),ok,,False
+F06,Fishes,a,fao,Stegastes rectifraenum,Stegastes imbricatus,4.3,ODea2016_S4 (166),ok,,True
+F07,Fishes,a,fao,Sargocentron suborbitalis,Sargocentron vexillarium,5.61,ODea2016_S4 (168),ok,,False
+F08,Fishes,b,override,Microspathodon dorsalis,Microspathodon chrysurus,4.31,ODea2016_S4 (166),ok,,False
+F09,Fishes,a,fao,Calamus brachysomus,Calamus nodosus,9.97,ODea2016_S4 (169),ok,,False
+F10,Fishes,a,override,Plectrypops lima,Plectrypops retrospinis,9.26,ODea2016_S4 (168),ok,,False
+F11,Fishes,a,fao,Pomacanthus zonipectus,Pomacanthus paru;Pomacanthus arcuatus,2.1,ODea2016_S4 (171),ok,,False
+F12,Fishes,a,fao,Stegastes flavilatus,Stegastes diencaeus;Stegastes fuscus;Stegastes adustus;Stegastes variabilis;Stegastes leucostictus,10.53,ODea2016_S4 (166),ok,,False
+F13,Fishes,,unresolved,,,0.2,ODea2016_S4 (3;175),conspecific,,False
+F14,Fishes,,unresolved,,,0.4,ODea2016_S4 (3;175),conspecific,,False
+F15,Fishes,,unresolved,,,0.43,ODea2016_S4 (3;175),conspecific,,False
+F16,Fishes,,unresolved,,,0.45,ODea2016_S4 (3),conspecific,,False
+F17,Fishes,b,fao,Mulloidichthys dentatus;Mulloidichthys vanicolensis;Mulloidichthys mimicus,Mulloidichthys martinicus,0.7,ODea2016_S4 (69),ok,,False
+F18,Fishes,a,fao,Epinephelus clippertonensis;Epinephelus labriformis,Epinephelus adscensionis,0.9,ODea2016_S4 (176),ok,,False
+F19,Fishes,a,fao,Abudefduf concolor,Abudefduf taurus,1.33,ODea2016_S4 (3;177),ok,,False
+F20,Fishes,a,fao,Anisotremus interruptus,Anisotremus surinamensis,1.57,ODea2016_S4 (175;178-180),ok,,False
+F21,Fishes,a,fao,Centropomus medius,Centropomus pectinatus,1.6,ODea2016_S4 (181),ok,,False
+F22,Fishes,b,fao,Lutjanus peru,Lutjanus campechanus,1.77,ODea2016_S4 (182),ok,,False
+F23,Fishes,a,fao,Cephalopholis panamensis,Cephalopholis cruentata,1.9,ODea2016_S4 (176),ok,,False
+F24,Fishes,a,fao,Lutjanus argentiventris,Lutjanus jocu,2.15,ODea2016_S4 (182),ok,,False
+F25,Fishes,b,fao,Lutjanus novemfasciatus,Lutjanus cyanopterus,2.41,ODea2016_S4 (182),ok,,False
+F26,Fishes,a,fao,Anisotremus taeniatus,Anisotremus virginicus,3.11,ODea2016_S4 (175;178-180),ok,,False
+F27,Fishes,a,fao,Abudefduf troschelii,Abudefduf saxatilis,3.4,ODea2016_S4 (177;183),ok,,False
+F28,Fishes,,unresolved,,,3.5,ODea2016_S4 (184),conspecific,,False
+F29,Fishes,,unresolved,,,3.9,ODea2016_S4 (3;175;185),conspecific,,False
+F30,Fishes,a,fao,Holacanthus passer,Holacanthus ciliaris,3.97,ODea2016_S4 (3;175;186),ok,,False
+F31,Fishes,a,fao,Rypticus bicolor,Rypticus saponaceus,4.2,ODea2016_S4 (175;185;187),ok,,False
+F32,Fishes,b,fao,Lutjanus guttatus,Lutjanus synagris,4.54,ODea2016_S4 (182),ok,,False
+F33,Fishes,a,fao,Dermatolepis dermatolepis,Dermatolepis inermis,4.6,ODea2016_S4 (188),ok,,False
+F34,Fishes,a,fao,Chaetodipterus zonatus,Chaetodipterus faber,4.7,ODea2016_S4 (3;185),ok,,False
+F35,Fishes,a,fao,Tylosurus pacificus,Tylosurus acus,4.77,ODea2016_S4 (189),ok,,False
+F36,Fishes,a,fao,Halichoeres nicholsi,Halichoeres bivittatus;Halichoeres garnoti;Halichoeres radiatus;Halichoeres poeyi,4.8,ODea2016_S4 (190),ok,,False
+F37,Fishes,a,fao,Hippocampus ingens;Hippocampus fisheri,Hippocampus reidi;Hippocampus algiricus,5.1,ODea2016_S4 (191),ok,,False
+F38,Fishes,a,fao,Alphestes immaculatus;Alphestes multiguttatus,Alphestes afer,5.2,ODea2016_S4 (176;188),ok,,False
+F39,Fishes,a,fao,Scorpaena mystes,Scorpaena plumieri,5.5,ODea2016_S4 (175),ok,,False
+F40,Fishes,,unresolved,,,5.83,ODea2016_S4 (192),conspecific,,False
+F41,Fishes,a,fao,Scomberomorus sierra;Scomberomorus concolor,Scomberomorus regalis;Scomberomorus brasiliensis,6.03,ODea2016_S4 (193),ok,,False
+F42,Fishes,a,fao,Halichoeres dispilus,Halichoeres pictus,7.15,ODea2016_S4 (190),ok,,False
+F43,Fishes,a,fao,Lutjanus inermis,Ocyurus chrysurus,7.29,ODea2016_S4 (182),ok,,False
+F44,Fishes,a,fao,Paranthias colonus,Paranthias furcifer,7.83,ODea2016_S4 (3;175;176),ok,,False
+F45,Fishes,b,fao,Ophioblennius steindachneri,Ophioblennius macclurei,11.23,ODea2016_S4 (3;175;194),ok,,False
+F46,Fishes,a,fao,Nicholsina denticulata,Nicholsina usta,12.1,ODea2016_S4 (195-197),ok,,False
+F47,Fishes,a,fao,Strongylura exilis,Strongylura marina,12.42,ODea2016_S4 (189),ok,,False
+F48,Fishes,a,fao,Evorthodus minutus,Evorthodus lyricus,13.5,ODea2016_S4 (198),ok,,False
+F49,Fishes,a,fao,Centropomus robalito,Centropomus ensiferus,14.55,ODea2016_S4 (199),ok,,False
+F50,Fishes,,unresolved,,,15.18,ODea2016_S4 (189),drop,both Strongylura scapularis and S. fluviatilis are eastern Pacific in FishBase; table entry cannot be sided,False
+F51,Fishes,,unresolved,,,18.93,ODea2016_S4 (3;175),conspecific,,False
+F52,Fishes,b,fao,Acanthemblemaria exilispinus,Acanthemblemaria betinensis,20.32,ODea2016_S4 (200),ok,,False
+F53,Fishes,b,fao,Dormitator latifrons,Dormitator maculatus,,Thacker2017 Table 1,ok,,False
+F54,Fishes,b,fao,Eleotris armiger,Eleotris smaragdus,,Thacker2017 Table 1,ok,,False
+F55,Fishes,b,fao,Gobiomorus maculatus,Gobiomorus dormitor,,Thacker2017 Table 1,ok,,False
+F56,Fishes,b,override,Leptophilypnus panamensis,Leptophilypnus fluviatilis,,Thacker2017 Table 1,ok,,False
+G01,Gastropods,a,fao,Conus gladiator,Conus mus;Conus tabidus,4.9,ODea2016_S4 (164;173),ok,,False
+G02,Gastropods,b,override,Conus purpurascens,Conus ermineus,3.75,ODea2016_S4 (164;174),ok,,False
+G03,Gastropods,b,fao,Littoraria variegata,Littoraria irrorata,6.13,ODea2016_S4 (170),ok,,False
+G04,Gastropods,a,fao,Conus perplexus,Conus puncticulatus,9.31,ODea2016_S4 (164;174),ok,,False
+G05,Gastropods,b,fao,Conus bartschi;Conus brunneus,Conus regius,10.59,ODea2016_S4 (164),ok,,False
+G06,Gastropods,a,override,Echinolittorina apicina;Echinolittorina paytensis,Echinolittorina riisei,11.15,ODea2016_S4 (164;173),ok,,False
+G07,Gastropods,a,override,Echinolittorina aspera;Echinolittorina dubiosa;Echinolittorina tenuistriata,Echinolittorina interrupta,7.95,ODea2016_S4 (164),ok,,False
+G08,Gastropods,a,override,Echinolittorina modesta;Echinolittorina conspersa,Echinolittorina ziczac,8.3,ODea2016_S4 (164),ok,,False
+G09,Gastropods,a,override,Bulla gouldiana;Bulla punctulata,Bulla mabillei,7.87,ODea2016_S4 (172),ok,,True
+G10,Gastropods,a,override,Nerita scabricosta,Nerita peloronta;Nerita versicolor,9.43,ODea2016_S4 (155),ok,,False
+G11,Gastropods,a,fao,Echinolittorina galapagiensis,Echinolittorina tuberculata;Echinolittorina vermeiji;Echinolittorina granosa;Echinolittorina miliaris;Echinolittorina helenae,11.45,ODea2016_S4 (164),ok,,False
+G12,Gastropods,a,override,Nerita funiculata,Nerita tessellata;Nerita fulgurans;Nerita senegalensis,7.03,ODea2016_S4 (155),ok,,False
+G13,Gastropods,a,override,Littoraria rosewateri,Littoraria tessellata,11.3,ODea2016_S4 (170),ok,,False
+G14,Gastropods,b,override,Littoraria varia;Littoraria zebra;Littoraria irrorata;Littoraria variegata,Littoraria nebulosa,10.15,ODea2016_S4 (170),drop,Littoraria clade sides mix Pacific and Atlantic species,False
+G15,Gastropods,a,override,Crepidula incurva,Crepidula convexa,5.95,ODea2016_S4 (213),ok,,False
+G16,Gastropods,a,fao,Strombus peruvianus,Strombus raninus,7.4,ODea2016_S4 (214),ok,,False
+G17,Gastropods,a,fao,Tegula verrucosa,Tegula viridula,7.6,ODea2016_S4 (215),ok,,False
+G18,Gastropods,a,fao,Macrocypraea cervinetta,Macrocypraea zebra;Macrocypraea cervus,11.5,ODea2016_S4 (216),ok,,False
+G19,Gastropods,a,fao,Strombus gracilior,Strombus alatus;Strombus pugilis,12.1,ODea2016_S4 (214),ok,,False
+G20,Gastropods,a,fao,Elysia diomedea,Elysia crispata;Elysia clarki,12.95,ODea2016_S4 (217),ok,,False
+G21,Gastropods,a,override,Tegula corteziana,Tegula fasciata,13.7,ODea2016_S4 (218),ok,,False
+G22,Gastropods,b,fao,Plicopurpura pansa,Plicopurpura patula,16.0,ODea2016_S4 (219),ok,,False
+B01,Bivalves,a,override,Dallocardia senticosa,Acrosterigma magnum,7.95,ODea2016_S4 (167),ok,,False
+B02,Bivalves,b,override,Arcopsis solida,Arcopsis adamsi,40.12,ODea2016_S4 (158;159),ok,,False
+B03,Bivalves,b,override,Barbatia reeveana,Barbatia candida,13.99,ODea2016_S4 (158;159),ok,,False
+B04,Bivalves,a,override,Barbatia illota,Barbatia tenera,16.02,ODea2016_S4 (158;159),ok,,False
+B05,Bivalves,b,override,Phlogocardia belcheri,Trachycardium egmontianum,13.87,ODea2016_S4 (167),ok,,False
+B06,Bivalves,b,override,Laevicardium elenense,Laevicardium pictum,15.13,ODea2016_S4 (167),ok,,False
+B07,Bivalves,a,override,Papyridea aspersa,Papyridea semisulcata,26.64,ODea2016_S4 (167),ok,,False
+B08,Bivalves,b,override,Anadara nux,Anadara chemnitzii,24.69,ODea2016_S4 (158;159),ok,,False
+B09,Bivalves,b,override,Apiocardia obovalis;Trigoniocardia granifera,Americardia media,17.82,ODea2016_S4 (167),ok,,False
+B10,Bivalves,a,override,Arca mutabilis,Arca imbricata,30.08,ODea2016_S4 (158;159),ok,,False
+B11,Bivalves,a,override,Brachidontes semilaevis,Brachidontes exustus,21.4,ODea2016_S4 (220),ok,,False
+B12,Bivalves,a,override,Brachidontes adamsianus,Brachidontes exustus,23.7,ODea2016_S4 (220),drop,Atlantic member duplicates B11 at species level,False
+E01,Echinoids,b,override,Mellita notabilis;Mellita kanakoffi,Mellita quinquiesperforata,13.58,ODea2016_S4 (161),ok,,False
+E02,Echinoids,a,override,Mellita longifissa;Mellita grantii,Mellita isometra;Mellita tenuis;Mellita quinquiesperforata,24.47,ODea2016_S4 (161),ok,,False
+E03,Echinoids,a,override,Meoma ventricosa grandis,Meoma ventricosa,4.5,ODea2016_S4 (221),drop,subspecies pair; SeaLifeBase holds one record for both,False
+E04,Echinoids,a,fao,Diadema mexicanum,Diadema antillarum,5.95,ODea2016_S4 (3;222),ok,,False
+E05,Echinoids,a,fao,Astropyga pulvinata,Astropyga magnifica,9.9,ODea2016_S4 (222),ok,,False
+E06,Echinoids,a,fao,Tripneustes depressus;Tripneustes gratilla,Tripneustes ventricosus,11.83,ODea2016_S4 (3;223),ok,,False
+E07,Echinoids,a,fao,Eucidaris thouarsii,Eucidaris tribuloides,12.84,ODea2016_S4 (3;224),ok,,False
+E08,Echinoids,a,fao,Echinometra vanbrunti,Echinometra lucunter,13.23,ODea2016_S4 (225),ok,,False
+E09,Echinoids,a,override,Arbacia spatuligera,Arbacia lixula,13.5,ODea2016_S4 (226),ok,,True
+E10,Echinoids,a,override,Lytechinus semituberculatus,Lytechinus variegatus;Lytechinus williamsi,17.8,ODea2016_S4 (227),ok,,False
+C01,Crustaceans,a,override,Chthamalus mexicanus,Chthamalus proteus,0.6,ODea2016_S4 (201),ok,,False
+C02,Crustaceans,,unresolved,,,1.6,ODea2016_S4 (202),conspecific,,False
+C03,Crustaceans,a,override,Callinectes toxotes,Callinectes sapidus,1.95,ODea2016_S4 (203),ok,,False
+C04,Crustaceans,a,override,Euraphia eastropacensis,Euraphia rhizophorae,2.3,ODea2016_S4 (201),ok,,False
+C05,Crustaceans,,unresolved,,,2.4,ODea2016_S4 (204),conspecific,,False
+C06,Crustaceans,a,fao,Callinectes arcuatus,Callinectes ornatus,2.55,ODea2016_S4 (203),ok,,False
+C07,Crustaceans,,unresolved,,,3.7,ODea2016_S4 (202),conspecific,,False
+C08,Crustaceans,a,override,Sesarma rhizophorae,Sesarma reticulatum;Sesarma curacaoense,4.1,ODea2016_S4 (205),ok,,False
+C09,Crustaceans,,unresolved,,,4.9,ODea2016_S4 (202),conspecific,,False
+C10,Crustaceans,a,override,Alpheus antepenultimus,Alpheus chacei,5.4,ODea2016_S4 (206),ok,,False
+C11,Crustaceans,a,override,Sesarma sulcatum;Sesarma aequatoriale,Sesarma crassipes,6.2,ODea2016_S4 (205),ok,,False
+C12,Crustaceans,a,override,Alpheus rostratus,Alpheus paracrinitus,6.4,ODea2016_S4 (206),ok,,False
+C13,Crustaceans,a,override,Petrolisthes glasselli,Petrolisthes rosariensis,6.7,ODea2016_S4 (202),ok,,False
+C14,Crustaceans,a,override,Alpheus colombiensis,Alpheus estuariensis,6.8,ODea2016_S4 (206),ok,,False
+C15,Crustaceans,,unresolved,,,7.3,ODea2016_S4 (206),conspecific,,False
+C16,Crustaceans,,unresolved,,,8.7,ODea2016_S4 (206),conspecific,,False
+C17,Crustaceans,,unresolved,,,8.7,ODea2016_S4 (207),conspecific,,False
+C18,Crustaceans,a,override,Alpheus millsae,Alpheus nuttingi,9.4,ODea2016_S4 (206),ok,,False
+C19,Crustaceans,,unresolved,,,9.4,ODea2016_S4 (206),conspecific,,False
+C20,Crustaceans,a,override,Alpheus panamensis,Alpheus formosus,9.5,ODea2016_S4 (206),ok,,False
+C21,Crustaceans,,unresolved,,,9.5,ODea2016_S4 (206),conspecific,,False
+C22,Crustaceans,a,override,Synalpheus digueti,Synalpheus minus,9.5,ODea2016_S4 (207),ok,,False
+C23,Crustaceans,,unresolved,,,11.0,ODea2016_S4 (206),conspecific,,False
+C24,Crustaceans,a,override,Xiphopenaeus riveti,Xiphopenaeus kroyeri,11.1,ODea2016_S4 (208),ok,,False
+C25,Crustaceans,a,override,Petrolisthes haigae;Petrolisthes hirtispinosus,Petrolisthes marginatus,11.2,ODea2016_S4 (202),ok,,False
+C26,Crustaceans,,unresolved,,,11.5,ODea2016_S4 (206),conspecific,,False
+C27,Crustaceans,a,override,Penaeus vannamei,Penaeus duorarum;Penaeus paulensis;Penaeus setiferus,12.1,ODea2016_S4 (209),ok,,False
+C28,Crustaceans,,unresolved,,,12.1,ODea2016_S4 (207),conspecific,,False
+C29,Crustaceans,a,override,Alpheus umbo,Alpheus schmitti,13.2,ODea2016_S4 (206),ok,,False
+C30,Crustaceans,a,override,Alpheus saxidomus,Alpheus simus,13.9,ODea2016_S4 (206),ok,,False
+C31,Crustaceans,,unresolved,,,15.1,ODea2016_S4 (206),conspecific,,False
+C32,Crustaceans,,unresolved,,,15.5,ODea2016_S4 (206),conspecific,,False
+C33,Crustaceans,a,override,Emerita rathbunae,Emerita brasiliensis;Emerita benedicti;Emerita talpoida,15.8,ODea2016_S4 (210),ok,,False
+C34,Crustaceans,a,override,Alpheus naos;Alpheus aequus,Alpheus christofferseni,17.8,ODea2016_S4 (211),ok,,False
+C35,Crustaceans,,unresolved,,,18.9,ODea2016_S4 (206),conspecific,,False
+C36,Crustaceans,a,override,Austinixa felipensis,Austinixa cristata,19.5,ODea2016_S4 (212),ok,,False
+C37,Crustaceans,a,override,Synalpheus bannerorum,Synalpheus dominicensis,22.6,ODea2016_S4 (207),ok,,False

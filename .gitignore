@@ -1,0 +1,10 @@
+data/raw/
+data/lit/*.pdf
+data/lit/*.xml
+data/lit/*.txt
+data/lit/supp_*/
+data/derived/*.png
+__pycache__/
+.pytest_cache/
+data/lit/*.docx
+results/run_log.txt

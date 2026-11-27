@@ -1,0 +1,398 @@
+{
+  "R2H0_chlorophyll": {
+    "n": 45,
+    "pacific_larger": 37,
+    "share_pacific": 0.8222222222222222,
+    "p": 7.687045098236922e-06,
+    "ci95": [
+      0.6794657566063932,
+      0.9199820425428741
+    ],
+    "median_log_ratio": 1.0744320833488663,
+    "met_90pct": false,
+    "median_ratio": 2.928329381192663
+  },
+  "R2H1_measured_eggs": {
+    "n": 10,
+    "caribbean_larger": 8,
+    "share_caribbean": 0.8,
+    "p": 0.0546875,
+    "ci95": [
+      0.4439045376923585,
+      0.9747892736731665
+    ],
+    "median_log_ratio": 0.13340930740843565,
+    "by_source": {
+      "1_rc_dryweight": 4,
+      "2_barneche_diam": 2,
+      "3_fishbase_diam": 1,
+      "4_mcalister_vol": 3
+    },
+    "median_ratio_caribbean_over_pacific": 1.1427176254125826
+  },
+  "posthoc_R2H1_eggs_with_shrimp": {
+    "n": 12,
+    "caribbean_larger": 9,
+    "p": 0.072998046875,
+    "added": [
+      [
+        "C20",
+        0.546,
+        0.373
+      ],
+      [
+        "C30",
+        2.679,
+        5.339
+      ]
+    ]
+  },
+  "posthoc_alpheus_congeners": {
+    "pacific_species": [
+      "Alpheus inca",
+      "Alpheus lacertosus",
+      "Alpheus panamensis"
+    ],
+    "atlantic_species": [
+      "Alpheus amblyonyx",
+      "Alpheus angulosus",
+      "Alpheus armatus",
+      "Alpheus armillatus",
+      "Alpheus bahamensis",
+      "Alpheus estuariensis",
+      "Alpheus formosus",
+      "Alpheus heterochaelis",
+      "Alpheus immaculatus",
+      "Alpheus intrinsecus",
+      "Alpheus macrocheles",
+      "Alpheus nuttingi",
+      "Alpheus peasei",
+      "Alpheus polystictus",
+      "Alpheus simus",
+      "Alpheus thomasi"
+    ],
+    "n": 47,
+    "caribbean_larger": 32,
+    "share_caribbean": 0.6808510638297872,
+    "note": "one genus, so no clustered CI; Alpheus with abbreviated development have far larger eggs"
+  },
+  "R2H1_hatch_descriptive": {
+    "n": 4,
+    "caribbean_larger": 3,
+    "pairs": [
+      "F12",
+      "F27",
+      "F36",
+      "F37"
+    ]
+  },
+  "R2H2_invert_size": {
+    "n": 12,
+    "pacific_larger": 3,
+    "share_pacific": 0.25,
+    "p": 0.980712890625,
+    "ci95": [
+      0.05486064452799241,
+      0.5718584618780997
+    ],
+    "median_log_ratio": -0.1725217447170726,
+    "by_source": {
+      "sealifebase": 5,
+      "worms_max": 8
+    },
+    "by_group": {
+      "Crustaceans": {
+        "n": 3,
+        "pacific_larger": 3,
+        "share_pacific": 1.0,
+        "p": 0.125,
+        "ci95": [
+          0.2924017738212867,
+          1.0
+        ],
+        "median_log_ratio": 0.1273984943558252
+      },
+      "Echinoids": {
+        "n": 8,
+        "pacific_larger": 0,
+        "share_pacific": 0.0,
+        "p": 1.0,
+        "ci95": [
+          0.0,
+          0.36941664755281917
+        ],
+        "median_log_ratio": -0.4622440814598638
+      },
+      "Gastropods": {
+        "n": 1,
+        "pacific_larger": 0,
+        "share_pacific": 0.0,
+        "p": 1.0,
+        "ci95": [
+          0.0,
+          0.975
+        ],
+        "median_log_ratio": -0.0115608224010759
+      }
+    }
+  },
+  "posthoc_R2H2_urchins_schultz_only": {
+    "n": 7,
+    "pacific_larger": 1,
+    "share_pacific": 0.14285714285714285,
+    "p": 0.125,
+    "ci95": [
+      0.003610296861900811,
+      0.5787231970431982
+    ],
+    "median_log_ratio": -0.24009432715205042,
+    "pairs": [
+      [
+        "E01",
+        93.1,
+        100.0
+      ],
+      [
+        "E02",
+        61.2,
+        114.5
+      ],
+      [
+        "E04",
+        37.0,
+        110.0
+      ],
+      [
+        "E06",
+        118.0,
+        150.0
+      ],
+      [
+        "E07",
+        31.0,
+        57.0
+      ],
+      [
+        "E08",
+        80.0,
+        100.0
+      ],
+      [
+        "E10",
+        55.0,
+        50.5
+      ]
+    ]
+  },
+  "posthoc_worms_records_per_species": {
+    "pacific": 3.0833333333333335,
+    "atlantic": 5.583333333333333
+  },
+  "R2H3_age_model": {
+    "intercept": {
+      "coef": 0.4147410980492261,
+      "se": 0.34304676419005387,
+      "p": 0.23433489216870884
+    },
+    "divergence": {
+      "coef": 0.004216651648780122,
+      "se": 0.014153539569757803,
+      "p": 0.7674292046016461
+    },
+    "importance_diff": {
+      "coef": 0.010502061980701954,
+      "se": 0.06562431596764466,
+      "p": 0.873725500794891
+    },
+    "pair_mean_log_size": {
+      "coef": -0.11300936571419168,
+      "se": 0.0767787798754563,
+      "p": 0.14950792204649918
+    },
+    "n": 41,
+    "spearman_divergence_vs_size_mean": {
+      "rho": -0.34216027874564464,
+      "p": 0.028545449636267844
+    },
+    "spearman_divergence_vs_importance_mean": {
+      "rho": -0.2019748538962065,
+      "p": 0.20537912560097793
+    }
+  },
+  "R2H3_divergence_alone": {
+    "rho": 0.3170731707317074,
+    "p": 0.0433910624952526
+  },
+  "R2H4_congener_size": {
+    "n": 828,
+    "genera": 25,
+    "share_pacific": 0.5905797101449275,
+    "ci95": [
+      0.46445392218043213,
+      0.7305885277646933
+    ]
+  },
+  "R2H4_congener_eggs": {
+    "n": 29,
+    "genera": 6,
+    "share_pacific": 0.3793103448275862,
+    "ci95": [
+      0.125,
+      0.5
+    ],
+    "share_caribbean": 0.6206896551724138
+  },
+  "R2H4_congener_egg_pairs": [
+    [
+      "Acanthemblemaria hancocki",
+      "Acanthemblemaria rivasi",
+      -0.431
+    ],
+    [
+      "Halichoeres chierchiae",
+      "Halichoeres bivittatus",
+      0.079
+    ],
+    [
+      "Halichoeres chierchiae",
+      "Halichoeres garnoti",
+      0.015
+    ],
+    [
+      "Halichoeres chierchiae",
+      "Halichoeres maculipinna",
+      0.147
+    ],
+    [
+      "Halichoeres chierchiae",
+      "Halichoeres pictus",
+      0.063
+    ],
+    [
+      "Halichoeres chierchiae",
+      "Halichoeres poeyi",
+      0.047
+    ],
+    [
+      "Halichoeres dispilus",
+      "Halichoeres bivittatus",
+      -0.05
+    ],
+    [
+      "Halichoeres dispilus",
+      "Halichoeres garnoti",
+      -0.114
+    ],
+    [
+      "Halichoeres dispilus",
+      "Halichoeres maculipinna",
+      0.017
+    ],
+    [
+      "Halichoeres dispilus",
+      "Halichoeres poeyi",
+      -0.083
+    ],
+    [
+      "Halichoeres nicholsi",
+      "Halichoeres maculipinna",
+      0.116
+    ],
+    [
+      "Halichoeres nicholsi",
+      "Halichoeres pictus",
+      0.032
+    ],
+    [
+      "Halichoeres notospilus",
+      "Halichoeres bivittatus",
+      -0.068
+    ],
+    [
+      "Halichoeres notospilus",
+      "Halichoeres garnoti",
+      -0.131
+    ],
+    [
+      "Halichoeres notospilus",
+      "Halichoeres maculipinna",
+      0.0
+    ],
+    [
+      "Halichoeres notospilus",
+      "Halichoeres pictus",
+      -0.084
+    ],
+    [
+      "Halichoeres notospilus",
+      "Halichoeres poeyi",
+      -0.1
+    ],
+    [
+      "Lutjanus argentiventris",
+      "Lutjanus campechanus",
+      -0.022
+    ],
+    [
+      "Lutjanus argentiventris",
+      "Lutjanus griseus",
+      -0.035
+    ],
+    [
+      "Lutjanus argentiventris",
+      "Lutjanus synagris",
+      0.036
+    ],
+    [
+      "Microspathodon bairdii",
+      "Microspathodon chrysurus",
+      -0.018
+    ],
+    [
+      "Stegastes acapulcoensis",
+      "Stegastes adustus",
+      -0.05
+    ],
+    [
+      "Stegastes acapulcoensis",
+      "Stegastes diencaeus",
+      -0.344
+    ],
+    [
+      "Stegastes acapulcoensis",
+      "Stegastes leucostictus",
+      -0.901
+    ],
+    [
+      "Stegastes acapulcoensis",
+      "Stegastes partitus",
+      0.198
+    ],
+    [
+      "Stegastes acapulcoensis",
+      "Stegastes planifrons",
+      -0.344
+    ],
+    [
+      "Stegastes acapulcoensis",
+      "Stegastes variabilis",
+      -0.362
+    ],
+    [
+      "Stegastes flavilatus",
+      "Stegastes partitus",
+      0.118
+    ],
+    [
+      "Stegastes flavilatus",
+      "Stegastes planifrons",
+      -0.424
+    ],
+    [
+      "Strongylura exilis",
+      "Strongylura notata",
+      -0.345
+    ]
+  ],
+  "R2H4_twins_size_share": 0.45454545454545453
+}

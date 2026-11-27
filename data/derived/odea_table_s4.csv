@@ -1,0 +1,137 @@
+page,group,calibration,taxa,mean_div,rate,age_ma,ref
+18,Fishes,Calibration,"table S4. the Isthmus evolve at much of pairs in pairs in which pairs with phylogenies, Taxon / clade Chaetodon humeralis vs. Chaetodon ocellatus",10.25,3.01,3.40,(162)
+18,Fishes,Calibration,"Mycteroperca jordani vs. (M. bonaci,M. venenosa))",2.72,0.76,3.58,(163)
+18,Fishes,Calibration,Scarus hoefleri vs. Scarus perrico,3.16,0.66,4.82,(163)
+18,Fishes,Calibration,Balistes capriscus vs. Balistes polylepis,10.87,2.19,4.97,(165)
+18,Fishes,Calibration,Chromis alta vs. Chromis enchrysura,3.6,0.65,5.57,(166)
+18,Fishes,Calibration,Stegastes rectifraenum vs. Stegastes imbricatus,4.3,0.70,6.19,(166)
+18,Fishes,Calibration,Sargocentron suborbitalis vs. Sargocentron vexillarium,5.61,0.90,6.20,(168)
+18,Fishes,Calibration,Microspathodon chrysurus vs. Microspathodon dorsalis,4.31,0.66,6.56,(166)
+18,Fishes,Calibration,Calamus brachysomus vs. Calamus nodosus,9.97,1.25,8.00,(169)
+18,Fishes,Calibration,Plectrypops lima vs. Plectrypops retrospinis Pomacanthus,9.26,1.14,8.10,(168)
+18,Fishes,Calibration,"zonipectus vs. (Pomacanthus paru, Pomacanthus arcuatus)",2.1,0.24,8.60,(171)
+18,Fishes,Calibration,"Stegastes flavilatus vs. ((((S. diencaeus, S. fuscus),S. adustus),(S. variabilis,S.",10.53,1.10,9.61,(166)
+18,Gastropods,Calibration,"Conus gladiator vs. (E. mus, E. tabidus)",4.9,1.20,4.10,"(164, 173)"
+18,Gastropods,Calibration,Conus ermineus vs. C. purpurascens,3.75,0.89,4.20,"173) (164, 174)"
+19,Gastropods,Calibration,Littoraria irrorata vs. L. variegata,6.13,0.72,8.50,"(170) (164,"
+19,Gastropods,Calibration,Conus perplexus vs. puncticulatus,9.31,1.05,8.90,"(164, 174)"
+19,Gastropods,Calibration,"Conus regius vs. (C. bartschii, C. brunneus)",10.59,1.15,9.20,(164)
+19,Gastropods,Calibration,"(Echinolittorina apicina, E. paytensis) vs. E. riisei",11.15,1.08,10.36,"(164, 173)"
+19,Gastropods,Calibration,"(Echinolittorina aspera (E. dubiosa, E. tenuistriata)) vs. E. interrupta",7.95,0.74,10.75,(164)
+19,Gastropods,Calibration,"(Echinolittorina modesta, E.compresa)vs. (E. ziczac, E. ziczac(=E. soroziczac))",8.3,0.76,10.87,(164)
+19,Gastropods,Calibration,"(Bulla gouldiana, B. punctulata ) vs. B. mabillei",7.87,0.47,16.80,(172)
+19,Gastropods,Calibration,"Nerita scabricosta vs. (N. peloronta, N. versicolor) Echinolittorina",9.43,0.49,19.29,(155)
+19,Gastropods,Calibration,"galapagiensis vs. (((E. tuberculata, E. vermeiji) (E. granosa (E. miliaris, E. helenae)))",11.45,0.54,21.31,(164)
+19,Gastropods,Calibration,"Nerita funiculata, vs. (N. tessellata, N. fulgurans, N. senegalensis)",7.03,0.32,21.80,(155)
+19,Gastropods,Calibration,Littoraria rosewateri vs. L. tessellata,11.3,0.47,24.20,(170)
+19,Gastropods,Calibration,"Littoraria nebulosa vs. (L. varia, L. zebra, L. irrorara, L. variegata)",10.15,0.39,25.70,(170)
+19,Bivalves,Calibration,Dallocardia senticosum vs. Acrosterigma,7.95,1.33,6.00,(167)
+19,Bivalves,Calibration,magnum Arcopsis adamsi vs. A. solida,40.12,4.52,8.87,"(158, 159) (158,"
+19,Bivalves,Calibration,Barbatia candida vs. B. reeveana,13.99,1.47,9.54,"159) (158, 159) (158,"
+19,Bivalves,Calibration,Barbatia illota vs. B. tenera,16.02,1.43,11.23,"159) (158, 159)"
+19,Bivalves,Calibration,Trachycardium egmontianum vs. Phlogocardium belcheri,13.87,1.16,12.00,(167)
+19,Bivalves,Calibration,Laevicardium pictum vs. Laevicardium elenense,15.13,1.21,12.50,(167)
+19,Bivalves,Calibration,Papyridea aspersa vs. Papyridea semisulcata,26.64,1.67,16.00,(167)
+19,Bivalves,Calibration,Anadara chemnitzii vs. A. nux Amercardia media,24.69,1.18,20.95,"(158, 159)"
+19,Bivalves,Calibration,"vs. (Apiocardia abovalis, Trigoniocardia",17.82,0.85,21.00,(167)
+19,Bivalves,Calibration,granifera) Arca mutabilis vs. A. imbricata,30.08,1.09,27.50,"(158, 159)"
+20,Echinoids,Calibration,"Mellita quinquiesperforata vs. (M. notabilis, M kanakoffi)",13.58,4.23,3.21,(161)
+20,Echinoids,Calibration,"(Mellita longifissa, M. grantii) vs. (M. isometra, M. tenuis, M.",24.47,4.48,5.46,(161)
+20,Echinoids,Calibration,Overall Median,10.06,1.06,9.05,
+20,Echinoids,Calibration,Overall Minimum,2.1,0.24,3.21,
+20,Echinoids,Calibration,Overall Maximum,40.12,4.52,27.50,
+20,Fishes,calibration,Diodon hystrix vs. D. hystrix,0.2,,,"(3, 175) (3,"
+20,Fishes,calibration,Melichthys niger vs. M. niger,0.4,,,"175) (3, 175) (3,"
+20,Fishes,calibration,Alutera scripta vs. A. scripta,0.43,,,"175) (3, 175)"
+20,Fishes,calibration,Diodon holacanthus vs. D. holacanthus,0.45,,,(3)
+20,Fishes,calibration,"Mulloidichthys martinicus vs. (M. dentatus, M. vanicolensis, M. mimicus)",0.7,,,(69)
+20,Fishes,calibration,"(Epinephelus clippertonensis, E. labriformis) vs. E. adscencionis",0.9,,,(176)
+20,Fishes,calibration,Abudefduf concolor vs. A. taurus,1.33,,,"(3, 177) (175,"
+20,Fishes,calibration,Anisotremus interruptus vs. A. surinamensis,1.57,,,"(175, 178- 180)"
+20,Fishes,calibration,Centropomus medius vs. C. pectinatus,1.6,,,(181)
+20,Fishes,calibration,Lutjanus cempechanus vs. L. peru,1.77,,,(182)
+20,Fishes,calibration,Cephalopholis panamensis vs. C. cruentatus,1.9,,,(176)
+20,Fishes,calibration,Lutjanus argentiventris vs. L. jocu,2.15,,,(182)
+20,Fishes,calibration,Lutjanus cyanopterus vs. L. novemfasciatus,2.41,,,(182)
+20,Fishes,calibration,Anisotremus taeniatus vs. A. virginicus,3.11,,,"(175, 178- 180)"
+20,Fishes,calibration,Abudefduf troshelii vs. A. saxatilis,3.4,,,"180) (177, 183)"
+20,Fishes,calibration,Sphyrna tiburo vs S. tiburo,3.5,,,183) (184)
+21,Fishes,calibration,Gerres cinereus vs. G. cinereus,3.9,,,"(3, 175, 185)"
+21,Fishes,calibration,Holacanthus passer vs. H. ciliaris,3.97,,,"(3, 175, 186)"
+21,Fishes,calibration,Rypticus bicolor vs. R. saponaceus,4.2,,,"(175, 185, 187)"
+21,Fishes,calibration,Lutjanus synagris vs. L. guttatus,4.54,,,187) (182)
+21,Fishes,calibration,Dermatolepis dermatolepis vs. D. inermis,4.6,,,(188)
+21,Fishes,calibration,Chaetodipterus zonatus vs. C. faber (Tylosurus,4.7,,,"(3, 185)"
+21,Fishes,calibration,"melanotus, T. pacificus) vs. (T. a. rafale (T. a. imperialis, T. a.",4.77,,,(189)
+21,Fishes,calibration,"acus)) Halichoeres nicholsi vs. ((H. bivittatus, H. garnoti) (H. radiatus, H. poeyi))",4.8,,,(190)
+21,Fishes,calibration,"(Hippocampus ingens, H. fisheri) vs. (H. reidi, H. algiricus)",5.1,,,(191)
+21,Fishes,calibration,"(Alphistes immaculatus, A. multigutattus) vs. A. afer",5.2,,,"(176, 188)"
+21,Fishes,calibration,Scorpaena mystes vs. S. plumieri,5.5,,,(175)
+21,Fishes,calibration,Haeumulon steindachneri vs H. steindachneri,5.83,,,(192)
+21,Fishes,calibration,"(Scomberomorus sierra, S. concolor) vs. (S. regalis, S. brasiliensis)",6.03,,,(193)
+21,Fishes,calibration,Halichoeres dispilus vs. H. pictus,7.15,,,(190)
+21,Fishes,calibration,Lutjanus inermis vs. Ocyurus chrysurus,7.29,,,"(182) (3,"
+21,Fishes,calibration,Paranthias colonus vs. P. furcifer,7.83,,,"(3, 175, 176)"
+21,Fishes,calibration,Ophioblennius macclurei vs. Ophioblennius steindachneri,11.23,,,"(3, 175, 194)"
+21,Fishes,calibration,Nicholsina denticulata vs. N. usta,12.1,,,(195- 197)
+21,Fishes,calibration,"Strongylura exilis vs (S. marina, S. sp)",12.42,,,(189)
+21,Fishes,calibration,Evorthodus minutus vs. E. lyricus,13.5,,,(198)
+21,Fishes,calibration,Centropomus robalito vs. C. ensiferus,14.55,,,(199)
+21,Fishes,calibration,Strongylura scapularis vs S. fluviatilis,15.18,,,(189)
+21,Fishes,calibration,Heteropriacanthus cruentatus vs. H. cruentatus,18.93,,,"(3, 175)"
+21,Fishes,calibration,Acanthemblemaria betinensis vs. Acanthembemaria exilispinus,20.32,,,(200)
+21,Crustaceans,calibration,"Chthamalus ""mexicanus” vs. C. proteus",0.6,,,(201)
+21,Crustaceans,calibration,Petrolisthes armatus vs. P. armatus,1.6,,,(202)
+21,Crustaceans,calibration,Callinectes toxotes vs. C. sapidus,1.95,,,(203)
+22,Crustaceans,calibration,Euraphia eastropacensis vs. E.rhizophorae,2.3,,,(201)
+22,Crustaceans,calibration,Uca (Minuca) vocator vs. U. vocator,2.4,,,(204)
+22,Crustaceans,calibration,Callinectes arcuatus vs. C. ornatus,2.55,,,(203)
+22,Crustaceans,calibration,Petrolisthes galathinus vs. P. galathinus Sesarma,3.7,,,(202)
+22,Crustaceans,calibration,"rhizophorae vs. (S. reticulatum, S. sp nr. reticulatum, S.",4.1,,,(205)
+22,Crustaceans,calibration,curacaoense) Petrolisthes tonsorius vs. P. tonsorius,4.9,,,(202)
+22,Crustaceans,calibration,Alpheus antepenultimus A vs. A. chacei,5.4,,,(206)
+22,Crustaceans,calibration,"(Sesarma sulcatum, S. aequatoriale) vs. S. crassipes",6.2,,,(205)
+22,Crustaceans,calibration,Alpheus rostratus vs. A. paracrinitus spot,6.4,,,(206)
+22,Crustaceans,calibration,Petrolisthes glasselli vs. P. rosariensis,6.7,,,(202)
+22,Crustaceans,calibration,Alpheus colombiensis vs. A. estuarensis,6.8,,,(206)
+22,Crustaceans,calibration,Alpheus websteri vs. A. websteri,7.3,,,(206)
+22,Crustaceans,calibration,Alpheus cylindricus vs. A. cylindricus,8.7,,,(206)
+22,Crustaceans,calibration,Synalpheus brevicarpus vs. S. brevicarpus,8.7,,,(207)
+22,Crustaceans,calibration,Alpheus canalis- sp.B (blue) = millsae vs. A. nuttingi,9.4,,,(206)
+22,Crustaceans,calibration,Alpheus floridanus B’ vs. A. floridanus B,9.4,,,(206)
+22,Crustaceans,calibration,Alpheus panamensis vs. A. formosus-sp.A Alpheus,9.5,,,(206)
+22,Crustaceans,calibration,paracrinitus no spot vs. A. paracrinitus no,9.5,,,(206)
+22,Crustaceans,calibration,spot Synalpheus digueti vs. S. minus,9.5,,,(207)
+22,Crustaceans,calibration,Alpheus bouvieri vs. A. bouvieri,11.0,,,(206)
+22,Crustaceans,calibration,Xiphopenaeus riveti vs. X. sp. 2 (Petrolisthes,11.1,,,(208)
+22,Crustaceans,calibration,"haigae, P. hirtispinosus) vs. P. marginatus",11.2,,,(202)
+22,Crustaceans,calibration,Alpheus malleator vs. A. malleator Penaeus vannamei,11.5,,,(206)
+22,Crustaceans,calibration,"vs. (P. duorarum (P. paulensis, P. setiferus)",12.1,,,(209)
+22,Crustaceans,calibration,Synalpheus fritzmuelleri vs. S. fritzmuelleri,12.1,,,(207)
+22,Crustaceans,calibration,Alpheus umbo vs. A. schmitti,13.2,,,(206)
+22,Crustaceans,calibration,Alpheus saxidomus vs. A. simus,13.9,,,(206)
+22,Crustaceans,calibration,Alpheus floridanus A’ vs. A. floridanus A,15.1,,,(206)
+22,Crustaceans,calibration,Alpheus normanni vs. A. normanni Brazil,15.5,,,(206)
+23,Crustaceans,calibration,"Emerita rathbunae vs. (E. brasiliensis (E. benedicti, E. talpoida))",15.8,,,(210)
+23,Crustaceans,calibration,"(Alpheus naos, A. aequus) vs. A. christofferseni",17.8,,,(211)
+23,Crustaceans,calibration,Alpheus cristulifrons vs. A. cristulifrons,18.9,,,(206)
+23,Crustaceans,calibration,Austinixa felipensis vs. A. cristata clade,19.5,,,(212)
+23,Crustaceans,calibration,Synalpheus bannerorum vs. S. dominicensis,22.6,,,(207)
+23,Gastropods,calibration,"Crepidula incurva ""Peru"" vs. C. convexa ""Bocas""",5.95,,,(213)
+23,Gastropods,calibration,Strombus peruvianus vs. S. raninus,7.4,,,(214)
+23,Gastropods,calibration,Tegula verrucosa vs. T. viridula,7.6,,,(215)
+23,Gastropods,calibration,"Macrocypraea cervinetta vs. (M. zebra, M. cervus)",11.5,,,(216)
+23,Gastropods,calibration,"Strombus gracilior vs. (S. alatus, S. pugilis)",12.1,,,(214)
+23,Gastropods,calibration,"Elysia diomedea vs. (E. crispata, E. clarki)",12.95,,,(217)
+23,Gastropods,calibration,Tegula corteziana vs. T. fasciata,13.7,,,(218)
+23,Gastropods,calibration,Plicopurpura patula vs. P. pansa,16.0,,,(219)
+23,Bivalves,calibration,Brachidontes semilaevis vs. E. exustus-Gulf- Atlantic,21.4,,,(220)
+23,Bivalves,calibration,Brachidontes adamsianus vs. E. exustus-W. Caribbean,23.7,,,(220)
+23,Echinoids,calibration,Meoma ventricosa grandis vs. M. ventricosa,4.5,,,(221)
+23,Echinoids,calibration,Diadema mexicanum vs. D. antillarum,5.95,,,"(3, 222)"
+23,Echinoids,calibration,Astropyga pulvinata vs. A. magnifica,9.9,,,(222)
+23,Echinoids,calibration,"(Tripneustes depressus, T. gratilla) vs. T.",11.83,,,"(3, 223)"
+23,Echinoids,calibration,ventricosus Eucidaris thouarsi vs. E. tribuloides,12.84,,,"(3, 224)"
+23,Echinoids,calibration,Echinometra vanbrunti vs. E. lucunter,13.23,,,(225)
+23,Echinoids,calibration,Arbacia spatuligera vs. A. lixula Lytechinus,13.5,,,(226)
+23,Echinoids,calibration,"semituburculatus vs. (L. variegatus, L. williamsi)",17.8,,,(227)

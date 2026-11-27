@@ -1,0 +1,138 @@
+pair_id,group,taxa_a,taxa_b,mean_div,source,note
+F01,Fishes,Chaetodon humeralis,Chaetodon ocellatus,10.25,ODea2016_S4 (162),
+F02,Fishes,Mycteroperca jordani,Mycteroperca bonaci;Mycteroperca venenosa,2.72,ODea2016_S4 (163),
+F03,Fishes,Scarus hoefleri,Scarus perrico,3.16,ODea2016_S4 (163),
+F04,Fishes,Balistes capriscus,Balistes polylepis,10.87,ODea2016_S4 (165),
+F05,Fishes,Chromis alta,Chromis enchrysura,3.60,ODea2016_S4 (166),
+F06,Fishes,Stegastes rectifraenum,Stegastes imbricatus,4.30,ODea2016_S4 (166),Atlantic member is eastern Atlantic
+F07,Fishes,Sargocentron suborbitalis,Sargocentron vexillarium,5.61,ODea2016_S4 (168),
+F08,Fishes,Microspathodon chrysurus,Microspathodon dorsalis,4.31,ODea2016_S4 (166),
+F09,Fishes,Calamus brachysomus,Calamus nodosus,9.97,ODea2016_S4 (169),
+F10,Fishes,Plectrypops lima,Plectrypops retrospinis,9.26,ODea2016_S4 (168),
+F11,Fishes,Pomacanthus zonipectus,Pomacanthus paru;Pomacanthus arcuatus,2.10,ODea2016_S4 (171),
+F12,Fishes,Stegastes flavilatus,Stegastes diencaeus;Stegastes fuscus;Stegastes adustus;Stegastes variabilis;Stegastes leucostictus,10.53,ODea2016_S4 (166),
+F13,Fishes,Diodon hystrix,Diodon hystrix,0.20,ODea2016_S4 (3;175),conspecific
+F14,Fishes,Melichthys niger,Melichthys niger,0.40,ODea2016_S4 (3;175),conspecific
+F15,Fishes,Aluterus scriptus,Aluterus scriptus,0.43,ODea2016_S4 (3;175),conspecific
+F16,Fishes,Diodon holocanthus,Diodon holocanthus,0.45,ODea2016_S4 (3),conspecific
+F17,Fishes,Mulloidichthys martinicus,Mulloidichthys dentatus;Mulloidichthys vanicolensis;Mulloidichthys mimicus,0.70,ODea2016_S4 (69),Pacific clade includes Indo-Pacific species
+F18,Fishes,Epinephelus clippertonensis;Epinephelus labriformis,Epinephelus adscensionis,0.90,ODea2016_S4 (176),
+F19,Fishes,Abudefduf concolor,Abudefduf taurus,1.33,ODea2016_S4 (3;177),
+F20,Fishes,Anisotremus interruptus,Anisotremus surinamensis,1.57,ODea2016_S4 (175;178-180),
+F21,Fishes,Centropomus medius,Centropomus pectinatus,1.60,ODea2016_S4 (181),
+F22,Fishes,Lutjanus campechanus,Lutjanus peru,1.77,ODea2016_S4 (182),
+F23,Fishes,Cephalopholis panamensis,Cephalopholis cruentata,1.90,ODea2016_S4 (176),
+F24,Fishes,Lutjanus argentiventris,Lutjanus jocu,2.15,ODea2016_S4 (182),
+F25,Fishes,Lutjanus cyanopterus,Lutjanus novemfasciatus,2.41,ODea2016_S4 (182),
+F26,Fishes,Anisotremus taeniatus,Anisotremus virginicus,3.11,ODea2016_S4 (175;178-180),
+F27,Fishes,Abudefduf troschelii,Abudefduf saxatilis,3.40,ODea2016_S4 (177;183),
+F28,Fishes,Sphyrna tiburo,Sphyrna tiburo,3.50,ODea2016_S4 (184),conspecific
+F29,Fishes,Gerres cinereus,Gerres cinereus,3.90,ODea2016_S4 (3;175;185),conspecific
+F30,Fishes,Holacanthus passer,Holacanthus ciliaris,3.97,ODea2016_S4 (3;175;186),
+F31,Fishes,Rypticus bicolor,Rypticus saponaceus,4.20,ODea2016_S4 (175;185;187),
+F32,Fishes,Lutjanus synagris,Lutjanus guttatus,4.54,ODea2016_S4 (182),
+F33,Fishes,Dermatolepis dermatolepis,Dermatolepis inermis,4.60,ODea2016_S4 (188),
+F34,Fishes,Chaetodipterus zonatus,Chaetodipterus faber,4.70,ODea2016_S4 (3;185),
+F35,Fishes,Tylosurus pacificus,Tylosurus acus,4.77,ODea2016_S4 (189),Pacific side also T. melanotus (Indo-Pacific); Atlantic side subspecies of T. acus
+F36,Fishes,Halichoeres nicholsi,Halichoeres bivittatus;Halichoeres garnoti;Halichoeres radiatus;Halichoeres poeyi,4.80,ODea2016_S4 (190),
+F37,Fishes,Hippocampus ingens;Hippocampus fisheri,Hippocampus reidi;Hippocampus algiricus,5.10,ODea2016_S4 (191),H. fisheri is Hawaiian; H. algiricus east Atlantic
+F38,Fishes,Alphestes immaculatus;Alphestes multiguttatus,Alphestes afer,5.20,ODea2016_S4 (176;188),
+F39,Fishes,Scorpaena mystes,Scorpaena plumieri,5.50,ODea2016_S4 (175),
+F40,Fishes,Haemulon steindachneri,Haemulon steindachneri,5.83,ODea2016_S4 (192),conspecific
+F41,Fishes,Scomberomorus sierra;Scomberomorus concolor,Scomberomorus regalis;Scomberomorus brasiliensis,6.03,ODea2016_S4 (193),
+F42,Fishes,Halichoeres dispilus,Halichoeres pictus,7.15,ODea2016_S4 (190),
+F43,Fishes,Lutjanus inermis,Ocyurus chrysurus,7.29,ODea2016_S4 (182),
+F44,Fishes,Paranthias colonus,Paranthias furcifer,7.83,ODea2016_S4 (3;175;176),
+F45,Fishes,Ophioblennius macclurei,Ophioblennius steindachneri,11.23,ODea2016_S4 (3;175;194),
+F46,Fishes,Nicholsina denticulata,Nicholsina usta,12.10,ODea2016_S4 (195-197),
+F47,Fishes,Strongylura exilis,Strongylura marina,12.42,ODea2016_S4 (189),Atlantic side also an undescribed S. sp.
+F48,Fishes,Evorthodus minutus,Evorthodus lyricus,13.50,ODea2016_S4 (198),
+F49,Fishes,Centropomus robalito,Centropomus ensiferus,14.55,ODea2016_S4 (199),
+F50,Fishes,Strongylura scapularis,Strongylura fluviatilis,15.18,ODea2016_S4 (189),
+F51,Fishes,Heteropriacanthus cruentatus,Heteropriacanthus cruentatus,18.93,ODea2016_S4 (3;175),conspecific
+F52,Fishes,Acanthemblemaria betinensis,Acanthemblemaria exilispinus,20.32,ODea2016_S4 (200),
+F53,Fishes,Dormitator maculatus,Dormitator latifrons,,Thacker2017 Table 1,
+F54,Fishes,Eleotris smaragdus,Eleotris armiger,,Thacker2017 Table 1,
+F55,Fishes,Gobiomorus dormitor,Gobiomorus maculatus,,Thacker2017 Table 1,
+F56,Fishes,Leptophilypnus fluviatilis,Leptophilypnus panamensis,,Thacker2017 Table 1,
+G01,Gastropods,Conus gladiator,Conus mus;Conus tabidus,4.90,ODea2016_S4 (164;173),
+G02,Gastropods,Conus ermineus,Conus purpurascens,3.75,ODea2016_S4 (164;174),
+G03,Gastropods,Littoraria irrorata,Littoraria variegata,6.13,ODea2016_S4 (170),
+G04,Gastropods,Conus perplexus,Conus puncticulatus,9.31,ODea2016_S4 (164;174),
+G05,Gastropods,Conus regius,Conus bartschi;Conus brunneus,10.59,ODea2016_S4 (164),
+G06,Gastropods,Echinolittorina apicina;Echinolittorina paytensis,Echinolittorina riisei,11.15,ODea2016_S4 (164;173),
+G07,Gastropods,Echinolittorina aspera;Echinolittorina dubiosa;Echinolittorina tenuistriata,Echinolittorina interrupta,7.95,ODea2016_S4 (164),
+G08,Gastropods,Echinolittorina modesta;Echinolittorina conspersa,Echinolittorina ziczac,8.30,ODea2016_S4 (164),
+G09,Gastropods,Bulla gouldiana;Bulla punctulata,Bulla mabillei,7.87,ODea2016_S4 (172),
+G10,Gastropods,Nerita scabricosta,Nerita peloronta;Nerita versicolor,9.43,ODea2016_S4 (155),
+G11,Gastropods,Echinolittorina galapagiensis,Echinolittorina tuberculata;Echinolittorina vermeiji;Echinolittorina granosa;Echinolittorina miliaris;Echinolittorina helenae,11.45,ODea2016_S4 (164),
+G12,Gastropods,Nerita funiculata,Nerita tessellata;Nerita fulgurans;Nerita senegalensis,7.03,ODea2016_S4 (155),
+G13,Gastropods,Littoraria rosewateri,Littoraria tessellata,11.30,ODea2016_S4 (170),
+G14,Gastropods,Littoraria nebulosa,Littoraria varia;Littoraria zebra;Littoraria irrorata;Littoraria variegata,10.15,ODea2016_S4 (170),
+G15,Gastropods,Crepidula incurva,Crepidula convexa,5.95,ODea2016_S4 (213),
+G16,Gastropods,Strombus peruvianus,Strombus raninus,7.40,ODea2016_S4 (214),
+G17,Gastropods,Tegula verrucosa,Tegula viridula,7.60,ODea2016_S4 (215),
+G18,Gastropods,Macrocypraea cervinetta,Macrocypraea zebra;Macrocypraea cervus,11.50,ODea2016_S4 (216),
+G19,Gastropods,Strombus gracilior,Strombus alatus;Strombus pugilis,12.10,ODea2016_S4 (214),
+G20,Gastropods,Elysia diomedea,Elysia crispata;Elysia clarki,12.95,ODea2016_S4 (217),
+G21,Gastropods,Tegula corteziana,Tegula fasciata,13.70,ODea2016_S4 (218),
+G22,Gastropods,Plicopurpura patula,Plicopurpura pansa,16.00,ODea2016_S4 (219),
+B01,Bivalves,Dallocardia senticosa,Acrosterigma magnum,7.95,ODea2016_S4 (167),
+B02,Bivalves,Arcopsis adamsi,Arcopsis solida,40.12,ODea2016_S4 (158;159),
+B03,Bivalves,Barbatia candida,Barbatia reeveana,13.99,ODea2016_S4 (158;159),
+B04,Bivalves,Barbatia illota,Barbatia tenera,16.02,ODea2016_S4 (158;159),
+B05,Bivalves,Trachycardium egmontianum,Phlogocardia belcheri,13.87,ODea2016_S4 (167),
+B06,Bivalves,Laevicardium pictum,Laevicardium elenense,15.13,ODea2016_S4 (167),
+B07,Bivalves,Papyridea aspersa,Papyridea semisulcata,26.64,ODea2016_S4 (167),
+B08,Bivalves,Anadara chemnitzii,Anadara nux,24.69,ODea2016_S4 (158;159),
+B09,Bivalves,Americardia media,Apiocardia obovalis;Trigoniocardia granifera,17.82,ODea2016_S4 (167),
+B10,Bivalves,Arca mutabilis,Arca imbricata,30.08,ODea2016_S4 (158;159),
+B11,Bivalves,Brachidontes semilaevis,Brachidontes exustus,21.40,ODea2016_S4 (220),Atlantic side is Gulf/Atlantic lineage of B. exustus
+B12,Bivalves,Brachidontes adamsianus,Brachidontes exustus,23.70,ODea2016_S4 (220),Atlantic side is W Caribbean lineage of B. exustus; species-level traits duplicate B11
+E01,Echinoids,Mellita quinquiesperforata,Mellita notabilis;Mellita kanakoffi,13.58,ODea2016_S4 (161),
+E02,Echinoids,Mellita longifissa;Mellita grantii,Mellita isometra;Mellita tenuis;Mellita quinquiesperforata,24.47,ODea2016_S4 (161),
+E03,Echinoids,Meoma ventricosa grandis,Meoma ventricosa,4.50,ODea2016_S4 (221),subspecies
+E04,Echinoids,Diadema mexicanum,Diadema antillarum,5.95,ODea2016_S4 (3;222),
+E05,Echinoids,Astropyga pulvinata,Astropyga magnifica,9.90,ODea2016_S4 (222),
+E06,Echinoids,Tripneustes depressus;Tripneustes gratilla,Tripneustes ventricosus,11.83,ODea2016_S4 (3;223),
+E07,Echinoids,Eucidaris thouarsii,Eucidaris tribuloides,12.84,ODea2016_S4 (3;224),
+E08,Echinoids,Echinometra vanbrunti,Echinometra lucunter,13.23,ODea2016_S4 (225),
+E09,Echinoids,Arbacia spatuligera,Arbacia lixula,13.50,ODea2016_S4 (226),Atlantic member is eastern Atlantic
+E10,Echinoids,Lytechinus semituberculatus,Lytechinus variegatus;Lytechinus williamsi,17.80,ODea2016_S4 (227),
+C01,Crustaceans,Chthamalus mexicanus,Chthamalus proteus,0.60,ODea2016_S4 (201),
+C02,Crustaceans,Petrolisthes armatus,Petrolisthes armatus,1.60,ODea2016_S4 (202),conspecific
+C03,Crustaceans,Callinectes toxotes,Callinectes sapidus,1.95,ODea2016_S4 (203),
+C04,Crustaceans,Euraphia eastropacensis,Euraphia rhizophorae,2.30,ODea2016_S4 (201),
+C05,Crustaceans,Minuca vocator,Minuca vocator,2.40,ODea2016_S4 (204),conspecific
+C06,Crustaceans,Callinectes arcuatus,Callinectes ornatus,2.55,ODea2016_S4 (203),
+C07,Crustaceans,Petrolisthes galathinus,Petrolisthes galathinus,3.70,ODea2016_S4 (202),conspecific
+C08,Crustaceans,Sesarma rhizophorae,Sesarma reticulatum;Sesarma curacaoense,4.10,ODea2016_S4 (205),
+C09,Crustaceans,Petrolisthes tonsorius,Petrolisthes tonsorius,4.90,ODea2016_S4 (202),conspecific
+C10,Crustaceans,Alpheus antepenultimus,Alpheus chacei,5.40,ODea2016_S4 (206),
+C11,Crustaceans,Sesarma sulcatum;Sesarma aequatoriale,Sesarma crassipes,6.20,ODea2016_S4 (205),
+C12,Crustaceans,Alpheus rostratus,Alpheus paracrinitus,6.40,ODea2016_S4 (206),A. paracrinitus with spot
+C13,Crustaceans,Petrolisthes glasselli,Petrolisthes rosariensis,6.70,ODea2016_S4 (202),
+C14,Crustaceans,Alpheus colombiensis,Alpheus estuariensis,6.80,ODea2016_S4 (206),
+C15,Crustaceans,Alpheus websteri,Alpheus websteri,7.30,ODea2016_S4 (206),conspecific
+C16,Crustaceans,Alpheus cylindricus,Alpheus cylindricus,8.70,ODea2016_S4 (206),conspecific
+C17,Crustaceans,Synalpheus brevicarpus,Synalpheus brevicarpus,8.70,ODea2016_S4 (207),conspecific
+C18,Crustaceans,Alpheus millsae,Alpheus nuttingi,9.40,ODea2016_S4 (206),
+C19,Crustaceans,Alpheus floridanus,Alpheus floridanus,9.40,ODea2016_S4 (206),conspecific
+C20,Crustaceans,Alpheus panamensis,Alpheus formosus,9.50,ODea2016_S4 (206),
+C21,Crustaceans,Alpheus paracrinitus,Alpheus paracrinitus,9.50,ODea2016_S4 (206),conspecific
+C22,Crustaceans,Synalpheus digueti,Synalpheus minus,9.50,ODea2016_S4 (207),
+C23,Crustaceans,Alpheus bouvieri,Alpheus bouvieri,11.00,ODea2016_S4 (206),conspecific
+C24,Crustaceans,Xiphopenaeus riveti,Xiphopenaeus kroyeri,11.10,ODea2016_S4 (208),Atlantic side listed as X. sp. 2 (within X. kroyeri complex)
+C25,Crustaceans,Petrolisthes haigae;Petrolisthes hirtispinosus,Petrolisthes marginatus,11.20,ODea2016_S4 (202),
+C26,Crustaceans,Alpheus malleator,Alpheus malleator,11.50,ODea2016_S4 (206),conspecific
+C27,Crustaceans,Penaeus vannamei,Penaeus duorarum;Penaeus paulensis;Penaeus setiferus,12.10,ODea2016_S4 (209),
+C28,Crustaceans,Synalpheus fritzmuelleri,Synalpheus fritzmuelleri,12.10,ODea2016_S4 (207),conspecific
+C29,Crustaceans,Alpheus umbo,Alpheus schmitti,13.20,ODea2016_S4 (206),
+C30,Crustaceans,Alpheus saxidomus,Alpheus simus,13.90,ODea2016_S4 (206),
+C31,Crustaceans,Alpheus floridanus,Alpheus floridanus,15.10,ODea2016_S4 (206),conspecific
+C32,Crustaceans,Alpheus normanni,Alpheus normanni,15.50,ODea2016_S4 (206),conspecific
+C33,Crustaceans,Emerita rathbunae,Emerita brasiliensis;Emerita benedicti;Emerita talpoida,15.80,ODea2016_S4 (210),
+C34,Crustaceans,Alpheus naos;Alpheus aequus,Alpheus christofferseni,17.80,ODea2016_S4 (211),
+C35,Crustaceans,Alpheus cristulifrons,Alpheus cristulifrons,18.90,ODea2016_S4 (206),conspecific
+C36,Crustaceans,Austinixa felipensis,Austinixa cristata,19.50,ODea2016_S4 (212),
+C37,Crustaceans,Synalpheus bannerorum,Synalpheus dominicensis,22.60,ODea2016_S4 (207),
